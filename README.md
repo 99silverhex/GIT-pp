@@ -1,3 +1,3 @@
 # GIT-pp
-This is my first Repository
+This is my second Repository
 I am looking forward to....
