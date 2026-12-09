@@ -1,2 +1,3 @@
 # GIT-pp
-My first commit to a branch
+This is my first Repository
+I am looking forward to....
